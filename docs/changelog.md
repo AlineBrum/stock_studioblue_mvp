@@ -7,5 +7,5 @@ O versionamento segue o padrão de Versionamento Semântico (Semantic Versioning
 ### Adicionado
 - Criação do repositório oficial no GitHub.
 - Criação do README inicial do projeto.
-- Definição do escopo da versão 0.1.0.
+- Definição do escopo da v0.1.0.
 - Início da documentação técnica.
