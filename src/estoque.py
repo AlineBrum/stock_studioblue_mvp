@@ -5,6 +5,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 
 caminho_arquivo = "data/produtos.csv"
+caminho_compras = "data/lista_compras.csv"
 produtos = []
 
 # 1. Lê o arquivo e converte textos em números
@@ -38,6 +39,13 @@ for p in produtos:
 # 4. Top 5 itens de maior valor imobilizado
 top_5_itens = sorted(produtos, key=lambda p: p["valor_estoque"], reverse=True)[:5]
 
+# 5. Exporta a lista de reposição para um arquivo CSV
+colunas_compras = ["id", "nome", "categoria", "unidade", "quantidade_atual", "quantidade_min", "custo"]
+with open(caminho_compras, mode="w", encoding="utf-8", newline="") as arquivo_saida:
+    escritor = csv.DictWriter(arquivo_saida, fieldnames=colunas_compras, extrasaction="ignore")
+    escritor.writeheader()
+    escritor.writerows(produtos_repor)
+
 print("=== RESUMO DO ESTOQUE - STUDIO BLUE (v0.1.0) ===")
 print(f"Total de produtos cadastrados: {len(produtos)}")
 print(f"Valor total imobilizado em estoque: R$ {valor_total_estoque:.2f}")
@@ -54,3 +62,5 @@ for p in top_5_itens:
 print("\n--- LISTA PARA REPOSIÇÃO ---")
 for p in produtos_repor:
     print(f"- {p['nome']} (Atual: {p['quantidade_atual']} | Mínimo: {p['quantidade_min']})")
+
+print(f"\nArquivo de compras gerado com sucesso em: {caminho_compras}")

@@ -1,0 +1,13 @@
+id,nome,categoria,unidade,quantidade_atual,quantidade_min,custo
+17,mascaras,descartavel,pacote,1.0,1.0,15.0
+22,pincel_esfumar,equipamento,unidade,1.0,1.0,10.0
+25,cintilhante,quimico,unidade,2.0,2.0,4.0
+26,batida_coco,quimico,unidade,0.0,2.0,4.0
+27,branco,quimico,unidade,2.0,2.0,4.0
+28,top_blanc,quimico,unidade,2.0,2.0,4.0
+29,preto,quimico,unidade,1.0,2.0,4.0
+30,rebu,quimico,unidade,2.0,2.0,4.0
+37,tonificador,quimico,unidade,0.0,0.0,20.0
+40,fibravidro,descartavel,pacote,1.0,1.0,15.0
+41,prep,quimico,unidade,1.0,1.0,25.0
+42,pincel_po,acessorio,unidade,0.0,1.0,12.0
