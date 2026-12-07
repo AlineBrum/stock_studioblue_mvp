@@ -20,8 +20,9 @@ Responder às seguintes perguntas:
 
 ## Situação atual
 
-Versão atual: v0.1.0
-🟢 Concluída e funcional (leitura de CSV, cálculo financeiro, análise por categoria e exportação automática de lista de compras)
+Versão atual: v0.2.0
+🟢 Concluída e funcional (arquitetura modular, menu interativo no terminal, exportação de lista de compras e testes unitários automatizados)
+
 
 ## Estrutura do projeto
 
@@ -35,16 +36,18 @@ stock_studioblue_mvp/
 │   ├── modelo_dados.md
 │   └── principios.md
 └── src/
-    └── estoque.py            # Script principal de leitura e relatório
+   ├── dados.py              # Leitura e escrita de arquivos CSV
+│   ├── estoque.py            # Regras de negócio e consultas
+│   └── main.py               # Menu interativo no terminal
+└── tests/
+    └── test_estoque.py       # Testes unitários automatizados
 
 ## Como executar
 
 Pré-requisito: Python 3.10+ instalado (utiliza apenas bibliotecas nativas, sem dependências externas).
 
-Na pasta raiz do projeto, execute no terminal:
-python src/estoque.py
-
-O programa exibirá o relatório completo no terminal e atualizará automaticamente o arquivo data/lista_compras.csv.
+Para abrir o menu interativo: python src/main.py
+Para rodar os testes automatizados: python -m unittest discover -s tests -v
 
 ## Roadmap
 
